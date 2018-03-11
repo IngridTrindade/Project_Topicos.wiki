@@ -1,15 +1,8 @@
-Uso das TICs - Grupo Danielle Cardoso, Ingrid Trindade, Manuela Linhares
+# Uso das TICs na educação pública
+**Grupo: Danielle Cardoso, Ingrid Trindade, Manuela Linhares**
 
-A tecnologia está cada vez mais presente no nosso cotidiano, tanto a serviço do entretenimento como também da educação, entre outras categorias. Com isso, o nosso projeto terá como finalidade apresentar os aspectos positivos e a evolução das Tecnologias de Informação e Comunicação (TICs) em favor da educação pública brasileira através de gráficos comparativos com os anos anteriores e os dias atuais, indicadores e tabelas com dados relacionados ao tema. 
-O usuário terá a opção de analisar os dados de acordo com o nível de ensino (educação infantil, ensino fundamental, médio e técnico), faixa etária, estados ou regiões de seu interesse.
-
-
-
-
-
-
-https://www.ibge.gov.br/estatisticas-novoportal/multidominio/ciencia-tecnologia-e-inovacao/9137-pesquisa-sobre-o-uso-das-tecnologias-de-informacao-e-comunicacao-nas-empresas.html?&t=resultados
-
-http://portal.mec.gov.br/component/tags/tag/33994
-
+A tecnologia está cada vez mais presente no nosso cotidiano, tendo como principal objetivo facilitar a nossa vida pessoal, profissional e também acadêmica. Com isso, o nosso projeto terá como finalidade apresentar os aspectos positivos e a evolução das Tecnologias de Informação e Comunicação (TICs) em favor da educação pública brasileira através de gráficos (que poderão comparar dados de um ano com os de anos anteriores, se o usuário assim desejar), indicadores e tabelas com dados relacionados ao tema. 
+Para auxiliar na sua experiência o usuário terá a opção de analisar os informações, filtrando sua pesquisa, de acordo com o seu interesse em nível de ensino (ensino fundamental ou ensino médio), faixa etária, sexo, região ou dependência administrativa (municipal ou estadual), visto que poderá utilizar mais de um filtro em uma mesma busca. 
+Na elaboração do projeto citado acima, usaremos como base para a retirada de dados as seguintes fontes:
+http://cetic.br/tics/educacao/2016/alunos/
 http://cetic.br/pesquisa/educacao/publicacoes/
