@@ -5,4 +5,5 @@ A tecnologia está cada vez mais presente no nosso cotidiano, tendo como princip
 Para auxiliar na sua experiência o usuário terá a opção de analisar os informações, filtrando sua pesquisa, de acordo com o seu interesse em nível de ensino (ensino fundamental ou ensino médio), faixa etária, sexo, região ou dependência administrativa (municipal ou estadual), visto que poderá utilizar mais de um filtro em uma mesma busca. 
 Na elaboração do projeto citado acima, usaremos como base para a retirada de dados as seguintes fontes:
 http://cetic.br/tics/educacao/2016/alunos/
+
 http://cetic.br/pesquisa/educacao/publicacoes/
